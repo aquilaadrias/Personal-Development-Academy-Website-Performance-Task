@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="gallery/WebsiteIcon.png" type="image/x-icon" />
+    <link rel="stylesheet" href="stylesheets/style.css">
+    <link rel="stylesheet" href="stylesheets/navigator.css">
+    <title>Lesson 4 - Personal Development Academy</title>
+</head>
+
+<body>
+
+    <!-- Navigator Reference: https://www.youtube.com/watch?v=rlFjsp4BtRA&list=PL07efmqYWHZ81_zqshUgM-tz40MtzOmN9 -->
+
+<header class="header">
+    <nav class="nav container">
+      <div class="nav__data">
+        <a href="index.html" class="nav__logo">PerDev Academy</a>
+
+        <div class="nav__toggle" id="nav-toggle">
+          <img src="icons/Bar.svg" class="icons nav__burger" />
+          <img src="icons/xmark.svg" class="icons nav__close" />
+        </div>
+      </div>
+
+      <!-- Nav menu Bars -->
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <!-- Homepage -->
+          <li><a href="index.html" class="nav__link">Home</a></li>
+
+          <!-- Lessons Page -->
+          <li class="dropdown__item">
+            <a href="lessons.html" class="nav__link">
+              Lessons
+              <img src="icons/Downarrw.svg" class="dropdown__arrow icons" />
+            </a>
+
+            <ul class="dropdown__menu">
+              <!-- DropDown Submenu For Lessons -->
+              <li class="dropdown__subitem">
+                <div><a href="lesson1.html" class="dropdown__link">
+                    Lesson 1: Knowing Oneself <img class="icons" src="icons/plus.svg" />
+                  </a>
+                </div>
+
+
+                <!-- Dropdown submenu for Lesson 1 -->
+                <ul class="dropdown__submenu">
+                  <li>
+                    <a href="lesson1.html#objectives" class="dropdown__sublink"> Objectives </a>
+                  </li>
+                  <li>
+                    <a href="lesson1.html#introduction" class="dropdown__sublink"> Introduction </a>
+                  </li>
+                  <li>
+                    <a href="lesson1.html#concepts" class="dropdown__sublink"> Concepts </a>
+                  </li>
+                  <li>
+                    <a href="lesson1.html#activity" class="dropdown__sublink"> Activity </a>
+                  </li>
+                </ul>
+
+              <li class="dropdown__subitem">
+                <div><a href="lesson2.html" class="dropdown__link">
+                    Lesson 2: Developing the Whole Person <img class="icons" src="icons/plus.svg" />
+                  </a>
+                </div>
+
+
+                <!-- Dropdown submenu for Lesson 2 -->
+                <ul class="dropdown__submenu">
+                  <li>
+                    <a href="lesson2.html#objectives" class="dropdown__sublink"> Objectives </a>
+                  </li>
+                  <li>
+                    <a href="lesson2.html#introduction" class="dropdown__sublink"> Introduction </a>
+                  </li>
+                  <li>
+                    <a href="lesson2.html#concepts" class="dropdown__sublink"> Concepts </a>
+                  </li>
+                  <li>
+                    <a href="lesson2.html#activity" class="dropdown__sublink"> Activity </a>
+                  </li>
+                </ul>
+
+
+              </li>
+
+              <li class="dropdown__subitem">
+                <div><a href="lesson3.html" class="dropdown__link">
+                    Lesson 3: Developmental Stages in Middle and Late Adolescence <img class="icons"
+                      src="icons/plus.svg" />
+                  </a>
+                </div>
+
+
+                <!-- Dropdown submenu for Lesson 3 -->
+                <ul class="dropdown__submenu">
+                  <li>
+                    <a href="lesson3.html#objectives" class="dropdown__sublink"> Objectives </a>
+                  </li>
+                  <li>
+                    <a href="lesson3.html#introduction" class="dropdown__sublink"> Introduction </a>
+                  </li>
+                  <li>
+                    <a href="lesson3.html#concepts" class="dropdown__sublink"> Concepts </a>
+                  </li>
+                  <li>
+                    <a href="lesson3.html#activity" class="dropdown__sublink"> Activity </a>
+                  </li>
+                </ul>
+
+              </li>
+
+              <li class="dropdown__subitem">
+                <div><a href="lesson4.html" class="dropdown__link">
+                    Lesson 4: Challenges During Middle and Late Adolescence <img class="icons" src="icons/plus.svg" />
+                  </a>
+                </div>
+
+
+                <!-- Dropdown submenu for Lesson 4 -->
+                <ul class="dropdown__submenu">
+                  <li>
+                    <a href="lesson4.html#objectives" class="dropdown__sublink"> Objectives </a>
+                  </li>
+                  <li>
+                    <a href="lesson4.html#introduction" class="dropdown__sublink"> Introduction </a>
+                  </li>
+                  <li>
+                    <a href="lesson4.html#concepts" class="dropdown__sublink"> Concepts </a>
+                  </li>
+                  <li>
+                    <a href="lesson4.html#activity" class="dropdown__sublink"> Activity </a>
+                  </li>
+                </ul>
+              </li>
+
+              <li class="dropdown__subitem">
+                <div><a href="lesson5.html" class="dropdown__link">
+                    Lesson 5: Coping with Stress in Middle and Late Adolescence <img class="icons"
+                      src="icons/plus.svg" />
+                  </a>
+                </div>
+
+
+                <!-- Dropdown submenu for Lesson 5 -->
+                <ul class="dropdown__submenu">
+                  <li>
+                    <a href="lesson5.html#objectives" class="dropdown__sublink"> Objectives </a>
+                  </li>
+                  <li>
+                    <a href="lesson5.html#introduction" class="dropdown__sublink"> Introduction </a>
+                  </li>
+                  <li>
+                    <a href="lesson5.html#concepts" class="dropdown__sublink"> Concepts </a>
+                  </li>
+                  <li>
+                    <a href="lesson5.html#activity" class="dropdown__sublink"> Activity </a>
+                  </li>
+                </ul>
+              </li>
+
+              <li class="dropdown__subitem">
+                <div><a href="lesson6.html" class="dropdown__link">
+                    Lesson 6: Mental Health and Well-Being in Middle & Late Adolescence <img class="icons"
+                      src="icons/plus.svg" />
+                  </a>
+                </div>
+
+
+                <!-- Dropdown submenu for Lesson 6 -->
+                <ul class="dropdown__submenu">
+                  <li>
+                    <a href="lesson6.html#objectives" class="dropdown__sublink"> Objectives </a>
+                  </li>
+                  <li>
+                    <a href="lesson6.html#introduction" class="dropdown__sublink"> Introduction </a>
+                  </li>
+                  <li>
+                    <a href="lesson6.html#concepts" class="dropdown__sublink"> Concepts </a>
+                  </li>
+                  <li>
+                    <a href="lesson6.html#activity" class="dropdown__sublink"> Activity </a>
+                  </li>
+                </ul>
+              </li>
+
+              <li class="dropdown__subitem">
+                <div><a href="lesson7.html" class="dropdown__link">
+                    Lesson 7: Emotional Intelligence <img class="icons" src="icons/plus.svg" />
+                  </a>
+                </div>
+
+
+                <!-- Dropdown submenu for Lesson 7 -->
+                <ul class="dropdown__submenu">
+                  <li>
+                    <a href="lesson7.html#objectives" class="dropdown__sublink"> Objectives </a>
+                  </li>
+                  <li>
+                    <a href="lesson7.html#introduction" class="dropdown__sublink"> Introduction </a>
+                  </li>
+                  <li>
+                    <a href="lesson7.html#concepts" class="dropdown__sublink"> Concepts </a>
+                  </li>
+                  <li>
+                    <a href="lesson7.html#activity" class="dropdown__sublink"> Activity </a>
+                  </li>
+                </ul>
+              </li>
+
+              <li class="dropdown__subitem">
+                <div><a href="lesson8.html" class="dropdown__link">
+                    Lesson 8: Personal Relationships <img class="icons" src="icons/plus.svg" />
+                  </a>
+                </div>
+
+
+                <!-- Dropdown submenu for Lesson 8 -->
+                <ul class="dropdown__submenu">
+                  <li>
+                    <a href="lesson8.html#objectives" class="dropdown__sublink"> Objectives </a>
+                  </li>
+                  <li>
+                    <a href="lesson8.html#introduction" class="dropdown__sublink"> Introduction </a>
+                  </li>
+                  <li>
+                    <a href="lesson8.html#concepts" class="dropdown__sublink"> Concepts </a>
+                  </li>
+                  <li>
+                    <a href="lesson8.html#activity" class="dropdown__sublink"> Activity </a>
+                  </li>
+                </ul>
+              </li>
+
+              <li class="dropdown__subitem">
+                <div><a href="lesson9.html" class="dropdown__link">
+                    Lesson 9: Social Relationships <img class="icons" src="icons/plus.svg" />
+                  </a>
+                </div>
+
+
+                <!-- Dropdown submenu for Lesson 9-->
+                <ul class="dropdown__submenu">
+                  <li>
+                    <a href="lesson9.html#objectives" class="dropdown__sublink"> Objectives </a>
+                  </li>
+                  <li>
+                    <a href="lesson9.html#introduction" class="dropdown__sublink"> Introduction </a>
+                  </li>
+                  <li>
+                    <a href="lesson9.html#concepts" class="dropdown__sublink"> Concepts </a>
+                  </li>
+                  <li>
+                    <a href="lesson9.html#activity" class="dropdown__sublink"> Activity </a>
+                  </li>
+                </ul>
+              </li>
+
+              <li class="dropdown__subitem">
+                <div><a href="lesson10.html" class="dropdown__link">
+                    Lesson 10: Persons and Careers <img class="icons" src="icons/plus.svg" />
+                  </a>
+                </div>
+
+
+                <!-- Dropdown submenu for Lesson 10 -->
+                <ul class="dropdown__submenu">
+                  <li>
+                    <a href="lesson10.html#objectives" class="dropdown__sublink"> Objectives </a>
+                  </li>
+                  <li>
+                    <a href="lesson10.html#introduction" class="dropdown__sublink"> Introduction </a>
+                  </li>
+                  <li>
+                    <a href="lesson10.html#concepts" class="dropdown__sublink"> Concepts </a>
+                  </li>
+                  <li>
+                    <a href="lesson10.html#activity" class="dropdown__sublink"> Activity </a>
+                  </li>
+                </ul>
+              </li>
+          </li>
+        </ul>
+        </li>
+
+        <!-- Quiz Page -->
+        <li class="dropdown__item">
+          <a href="quiz.html" class="nav__link">
+            Quiz
+            <img src="icons/Downarrw.svg" class="dropdown__arrow icons" />
+          </a>
+
+          <ul class="dropdown__menu">
+            <li>
+              <a href="quizlesson1.html" class="dropdown__link">
+                Quiz 1
+              </a>
+            </li>
+
+            <li>
+              <a href="quizlesson2.html" class="dropdown__link">
+                Quiz 2
+              </a>
+            </li>
+
+            <li>
+              <a href="quizlesson3.html" class="dropdown__link">
+                Quiz 3
+              </a>
+            </li>
+
+            <li>
+              <a href="quizlesson4.html" class="dropdown__link">
+                Quiz 4
+              </a>
+            </li>
+
+            <li>
+              <a href="quizlesson5.html" class="dropdown__link">
+                Quiz 5
+              </a>
+            </li>
+
+            <li>
+              <a href="quizlesson6.html" class="dropdown__link">
+                Quiz 6
+              </a>
+            </li>
+
+            <li>
+              <a href="quizlesson7.html" class="dropdown__link">
+                Quiz 7
+              </a>
+            </li>
+
+            <li>
+              <a href="quizlesson8.html" class="dropdown__link">
+                Quiz 8
+              </a>
+            </li>
+
+            <li>
+              <a href="quizlesson9.html" class="dropdown__link">
+                Quiz 9
+              </a>
+            </li>
+
+            <li>
+              <a href="quizlesson10.html" class="dropdown__link">
+                Quiz 10
+              </a>
+            </li>
+          </ul>
+        </li>
+
+        <li><a href="resources.html" class="nav__link">Resources</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+
+
+    <main>
+        <!-- Hero Section -->
+        <section class="section">
+            <h1>Lesson 4: Challenges During Middle and Late Adolescence</h1>
+        </section>
+
+        <!-- Divider Section -->
+        <hr class="linebr" id="lessons" />
+
+        <!-- Lesson -->
+        <div class="content-layout">
+
+            <!-- Sidebar Navigation -->
+            <aside class="sidebar">
+
+                <h3>Lesson Contents</h3>
+
+                <ul class="sidebar-list">
+
+                    <li>
+                        <a href="#objectives">Objectives</a>
+                    </li>
+
+                    <li>
+                        <a href="#introduction">Introduction</a>
+                    </li>
+
+                    <!-- Concepts Dropdown -->
+                    <li class="sidebar-dropdown">
+
+                        <details>
+                            <summary>
+                                Concepts
+                                <span class="arrow">&darr;</span>
+                            </summary>
+
+                            <ul class="sidebar-sublist">
+                                <li>
+                                    <a href="#concept1">Concept 1</a>
+                                </li>
+
+                                <li>
+                                    <a href="#concept2">Concept 2</a>
+                                </li>
+                                <li>
+                                    <a href="#concept3">Concept 3</a>
+                                </li>
+                                <li>
+                                    <a href="#concept4">Concept 4</a>
+                                </li>
+                                <li>
+                                    <a href="#concept5">Concept 5</a>
+                                </li>
+                            </ul>
+                        </details>
+
+                    </li>
+
+                    <li>
+                        <a href="#conclude">Conclusion</a>
+                    </li>
+
+                    <li>
+                        <a href="#activity">Activity</a>
+                    </li>
+
+                </ul>
+
+            </aside>
+
+
+            
+<!-- Main Lesson Content -->
+<div class="content-content section">
+
+    <section class="lesson--info">
+
+        <!-- Learning Objectives -->
+        <div id="objectives" class="lesson--part">
+            <h2>Learning Objectives</h2>
+            <p>At the end of this lesson, learners should be able to:</p>
+            <ol>
+                <li>Identify common challenges experienced during middle and late adolescence.</li>
+                <li>Explain how physical, emotional, social, and academic changes can affect adolescents.</li>
+                <li>Recognize the effects of peer pressure and the importance of making responsible decisions.</li>
+                <li>Describe common challenges involving family, friendships, and personal identity.</li>
+                <li>Understand the importance of seeking guidance and support when facing difficulties.</li>
+            </ol>
+        </div>
+
+        <!-- Introduction -->
+        <div id="introduction" class="lesson--part">
+            <h2>Introduction</h2>
+
+            <p>Adolescence is an important stage of life filled with changes, discoveries, and new responsibilities. During middle and late adolescence, individuals begin to understand themselves better, develop relationships, make personal decisions, and prepare for adulthood.</p>
+
+            <p>However, these experiences do not always come easily. Teenagers may face challenges involving their emotions, physical development, friendships, family expectations, school responsibilities, and future plans.</p>
+
+            <p>For example, a student may feel pressured to maintain good grades while also trying to meet the expectations of their family and friends. These situations can become difficult to manage, especially when several challenges happen at the same time.</p>
+
+            <p>Understanding these challenges helps adolescents recognize their experiences, make responsible decisions, and learn when to seek support from people they trust.</p>
+        </div>
+
+        <!-- Concepts -->
+        <div id="concepts"></div>
+
+        <!-- Concept 1 -->
+        <div id="concept1" class="lesson--part">
+            <h2>A. Understanding the Challenges of Adolescence</h2>
+            <img src="gallery/challengesinadult.jpeg" alt="Challenge In Middle Ages"><a href="https://perdevreflectshenry.wordpress.com/wp-content/uploads/2017/01/mental-health-and-well-being-in-middle-and-late-adolescence.jpg" class="lesson--source">https://perdevreflectshenry.wordpress.com/wp-content/uploads/2017/01/mental-health-and-well-being-in-middle-and-late-adolescence.jpg</a>
+
+            <p>Challenges during adolescence refer to the difficulties and adjustments that individuals experience as they move from childhood toward adulthood.</p>
+
+            <p>These challenges may happen because adolescents are experiencing several changes at once. They are developing physically, learning to manage their emotions, building relationships, and discovering their personal identities.</p>
+
+            <p>Not every adolescent experiences the same challenges. Some may find it difficult to adjust to physical changes, while others may struggle with school responsibilities, friendships, or family expectations.</p>
+
+            <p>These experiences are a normal part of growing up. However, learning how to understand and respond to them is important for personal development.</p>
+        </div>
+
+        <!-- Concept 2 -->
+        <div id="concept2" class="lesson--part">
+            <h2>B. Physical and Emotional Challenges</h2>
+
+            <p>During middle and late adolescence, the body and emotions continue to develop. These changes may affect how teenagers see themselves, interact with others, and respond to everyday situations.</p>
+
+            <span><b>1. Physical Changes</b></span>
+
+            <p>Adolescents experience changes related to puberty and physical development. These changes may include differences in height, body structure, skin condition, voice, and other physical characteristics.</p>
+
+            <p>Some teenagers may feel uncomfortable or uncertain while adjusting to these changes. They may also compare themselves with other people or become more conscious of their appearance.</p>
+
+            <p><b>Example:</b> A student may feel uncomfortable when their physical development happens earlier or later than that of their classmates.</p>
+
+            <span><b>2. Emotional Changes</b></span>
+
+            <p>Emotional development involves learning how to understand and manage feelings. During adolescence, individuals may experience different emotions as they deal with school, friendships, family expectations, and personal experiences.</p>
+
+            <p>Some common emotional challenges include:</p>
+
+            <ul>
+                <li>Difficulty expressing personal feelings.</li>
+                <li>Feeling nervous about new responsibilities.</li>
+                <li>Becoming frustrated when things do not go as expected.</li>
+                <li>Experiencing uncertainty about personal decisions.</li>
+                <li>Finding it difficult to manage disappointment.</li>
+            </ul>
+
+            <p><b>Example:</b> A student who receives a lower grade than expected may feel disappointed and struggle to understand how to improve.</p>
+
+            <p>Learning to recognize emotions is an important step toward responding to situations in a healthy and responsible way.</p>
+        </div>
+
+        <!-- Concept 3 -->
+        <div id="concept3" class="lesson--part">
+            <h2>C. Social and Relationship Challenges</h2>
+            <img src="gallery/relationshipchallenges.jpeg" alt="Relationship Challenges"><a href="https://www.solhapp.com/blog/storage/untitled-design-29.jpg" class="lesson--source">https://www.solhapp.com/blog/storage/untitled-design-29.jpg</a>
+
+            <p>Social development becomes increasingly important during adolescence. Teenagers begin forming stronger friendships, developing romantic interests, and becoming more involved in different social groups.</p>
+
+            <p>Although relationships can provide support and happiness, they may also create challenges.</p>
+
+            <span><b>1. Peer Pressure</b></span>
+
+            <p>Peer pressure happens when individuals feel influenced or encouraged by people of the same age group to behave in a certain way. It may be positive or negative.</p>
+
+            <p><b>Positive peer pressure</b> encourages helpful behavior, such as studying together, joining school activities, and developing good habits.</p>
+
+            <p><b>Negative peer pressure</b> encourages decisions that may go against a person's values, responsibilities, or safety.</p>
+
+            <p><b>Example:</b> A student may feel pressured by friends to skip a class even though they know attending the lesson is important.</p>
+
+            <p>Adolescents should learn to make decisions based on their values and responsibilities rather than simply following what others expect.</p>
+
+            <span><b>2. Friendship Problems</b></span>
+
+            <p>Friendships may involve misunderstandings, disagreements, jealousy, or differences in opinions. These situations can become difficult when individuals do not communicate properly.</p>
+
+            <p><b>Example:</b> Two friends may misunderstand each other because of a message sent through social media.</p>
+
+            <p>Respect, honesty, communication, and understanding are important in maintaining healthy friendships.</p>
+
+            <span><b>3. Family Conflicts</b></span>
+
+            <p>As adolescents become more independent, disagreements with parents or guardians may happen. Teenagers may want more freedom, while their families may continue setting rules and expectations to guide them.</p>
+
+            <p><b>Example:</b> A teenager wants to spend more time with friends, but their parents expect them to finish schoolwork and household responsibilities first.</p>
+
+            <p>Listening to one another, expressing concerns respectfully, and finding reasonable agreements can help reduce misunderstandings within families.</p>
+        </div>
+
+        <!-- Concept 4 -->
+        <div id="concept4" class="lesson--part">
+            <h2>D. Academic and Personal Challenges</h2>
+            <img src="gallery/academicproblem.jpeg" alt="Academic Problems"><a href="https://www.solhapp.com/blog/storage/untitled-design-29.jpg" class="lesson--source">https://www.solhapp.com/blog/storage/untitled-design-29.jpg</a>
+
+            <p>Adolescents also face challenges related to education, personal responsibilities, and decisions about their future. These experiences become especially important as they prepare for adulthood.</p>
+
+            <span><b>1. Academic Pressure</b></span>
+
+            <p>Academic pressure refers to the stress or expectations students experience when trying to meet school requirements and perform well academically.</p>
+
+            <p>It may come from examinations, projects, deadlines, grades, family expectations, or personal goals.</p>
+
+            <p><b>Example:</b> A student has several activities and examinations scheduled in the same week and struggles to manage their time.</p>
+
+            <p>Developing good study habits, organizing tasks, and asking teachers for guidance can help students manage academic responsibilities.</p>
+
+            <span><b>2. Identity and Self-Discovery</b></span>
+
+            <p>During adolescence, individuals begin exploring their interests, beliefs, values, abilities, and goals. This process helps them develop a clearer understanding of who they are.</p>
+
+            <p>However, discovering one's identity can be challenging. Teenagers may feel uncertain about their interests, personal decisions, or the direction they want to take in life.</p>
+
+            <p><b>Example:</b> A student may be unsure about which career to pursue because they have several interests and have not yet identified their preferred field.</p>
+
+            <p>Exploring different activities, recognizing personal strengths, and learning from experiences can help individuals understand themselves better.</p>
+
+            <span><b>3. Decision-Making and Responsibility</b></span>
+
+            <p>As adolescents become more independent, they are expected to make more decisions and take responsibility for their actions.</p>
+
+            <p>Some decisions may involve choosing friends, managing time, selecting school activities, and planning for future education or employment.</p>
+
+            <p><b>Example:</b> A student must decide whether to spend their free time playing games or completing an assignment with an approaching deadline.</p>
+
+            <p>Responsible decision-making involves considering possible consequences, identifying priorities, and choosing actions that support personal goals and responsibilities.</p>
+        </div>
+
+        <!-- Concept 5 -->
+        <div id="concept5" class="lesson--part">
+            <h2>E. Ways to Handle Adolescent Challenges</h2>
+
+            <p>Challenges are part of growing up, but adolescents can develop skills that help them respond to difficult situations. Learning how to handle problems can improve decision-making, relationships, and personal development.</p>
+
+            <span><b>1. Develop Self-Awareness</b></span>
+
+            <p>Self-awareness means understanding your thoughts, feelings, strengths, limitations, and personal needs. Recognizing what you are experiencing can help you identify the problem and decide what to do next.</p>
+
+            <p><b>Example:</b> A student recognizes that they are becoming frustrated because they have too many unfinished activities.</p>
+
+            <span><b>2. Communicate Properly</b></span>
+
+            <p>Good communication allows individuals to express their thoughts and feelings clearly while respecting the opinions of others.</p>
+
+            <p><b>Example:</b> Instead of arguing with a parent, a teenager calmly explains why they want more time to participate in a school activity.</p>
+
+            <span><b>3. Make Responsible Decisions</b></span>
+
+            <p>Responsible decision-making involves thinking about the possible results of an action before choosing what to do.</p>
+
+            <p><b>Example:</b> A student refuses to join friends who are planning to skip class because they understand the importance of attending school.</p>
+
+            <span><b>4. Build Positive Relationships</b></span>
+
+            <p>Having supportive relationships with family members, friends, teachers, and other trusted people can help adolescents feel understood and guided.</p>
+
+            <p><b>Example:</b> A student asks a trusted teacher for advice when having difficulty understanding a school requirement.</p>
+
+            <span><b>5. Ask for Help When Needed</b></span>
+
+            <p>Not every challenge needs to be handled alone. Asking for help is a responsible way to address problems that may be difficult to manage independently.</p>
+
+            <p>Adolescents can approach trusted adults, parents or guardians, teachers, school counselors, or other appropriate support people when they need guidance.</p>
+
+            <p><b>Example:</b> A student who feels overwhelmed by school responsibilities talks to a teacher or school counselor to discuss possible ways to manage the situation.</p>
+        </div>
+
+        <!-- Conclusion -->
+        <div id="conclude" class="lesson--part">
+            <h2>Conclusion</h2>
+
+            <p>Middle and late adolescence are important stages of development that involve physical, emotional, social, and personal changes. Along with these changes, adolescents may experience challenges involving peer pressure, family relationships, academic responsibilities, and self-identity.</p>
+
+            <p>These challenges are different for every individual. Some may be difficult to understand or manage at first, but they can also provide opportunities to learn, become more responsible, and develop important life skills.</p>
+
+            <p>Developing self-awareness, communicating properly, making responsible decisions, building positive relationships, and asking for help when needed can help adolescents handle these experiences.</p>
+
+            <p>Remember that facing challenges does not mean a person is failing. Learning how to understand and respond to them is part of growing and becoming more prepared for adulthood.</p>
+        </div>
+
+        <!-- Activity -->
+        <div id="activity" class="lesson--part">
+            <h2>Activity</h2>
+
+            <span><b>Activity 1: Identify the Challenge</b></span>
+
+            <p><b>Directions:</b> Read each situation and identify the adolescent challenge being described. Choose your answer from the word bank. Write your answers on one whole sheet of paper.</p>
+
+            <p><b>Word Bank:</b></p>
+            <ul>
+                <li>Peer Pressure</li>
+                <li>Academic Pressure</li>
+                <li>Family Conflict</li>
+                <li>Identity and Self-Discovery</li>
+                <li>Friendship Problems</li>
+                <li>Decision-Making</li>
+            </ul>
+
+            <ol>
+                <li>A student feels pressured by classmates to skip a class even though they know it is wrong.</li>
+                <li>A teenager is unsure about which career to pursue because they have many interests.</li>
+                <li>A student struggles to finish several school projects and prepare for examinations.</li>
+                <li>Two friends misunderstand each other because of a message sent through social media.</li>
+                <li>A teenager disagrees with their parents about spending more time with friends instead of completing household responsibilities.</li>
+                <li>A student must choose between playing games and completing an assignment with an approaching deadline.</li>
+            </ol>
+
+            <span><b>Activity 2: How Would You Handle It?</b></span>
+
+            <p><b>Directions:</b> Read each situation and explain how you would handle it. Write your answers on one whole sheet of paper.</p>
+
+            <ol>
+                <li>Your friends invite you to join an activity that goes against your personal values. What would you do?</li>
+                <li>You have several school activities to finish, and you are having difficulty managing your time. What steps would you take?</li>
+                <li>You and a family member disagree about something important. How would you communicate your thoughts respectfully?</li>
+                <li>You feel uncertain about your future career. Who could you approach for guidance, and what could you do to explore your interests?</li>
+            </ol>
+
+            <span><b>Reflection</b></span>
+
+            <p>Why is it important for adolescents to understand the challenges they experience and learn how to handle them responsibly?</p>
+
+            <p>Write your answer in 2-3 sentences on one whole sheet of paper.</p>
+
+            <div class="centerdiv">
+                <button type="button" class="btn" onclick="showAns()">Show Answer Key</button>
+            </div>
+
+            <div class="ansfield">
+                <div id="Ans" class="centerdiv">
+                    <ol>
+                        <li>Peer Pressure</li>
+                        <li>Identity and Self-Discovery</li>
+                        <li>Academic Pressure</li>
+                        <li>Friendship Problems</li>
+                        <li>Family Conflict</li>
+                        <li>Decision-Making</li>
+                    </ol>
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+
+        </div>
+
+
+        <!-- Sakit ng paa ko!! Footer -->
+        <footer class="site-footer">
+            <div class="footer-content">
+                <div>
+                    <h2>PerDev Academy</h2>
+                </div>
+
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="lessons.html">Lessons</a>
+                    <a href="quiz.html">Quiz</a>
+                    <a href="resources.html">Resources</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Group 2. For educational purposes only.</p>
+            </div>
+        </footer>
+    </main>
+    <script src="scripts/script.js"></script>
+    <script src="scripts/quiz.js"></script>
+</body>
+
+</html>

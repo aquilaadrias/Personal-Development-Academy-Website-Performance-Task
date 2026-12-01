@@ -1,0 +1,594 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="gallery/WebsiteIcon.png" type="image/x-icon" />
+    <link rel="stylesheet" href="stylesheets/navigator.css" />
+    <link rel="stylesheet" href="stylesheets/style.css" />
+    <link rel="stylesheet" href="stylesheets/quiz.css">
+    <title>Quiz 2 - Personal Development Academy</title>
+</head>
+
+<body>
+    <!-- Navigator Reference: https://www.youtube.com/watch?v=rlFjsp4BtRA&list=PL07efmqYWHZ81_zqshUgM-tz40MtzOmN9 -->
+
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav__data">
+                <a href="index.html" class="nav__logo">PerDev Academy</a>
+
+                <div class="nav__toggle" id="nav-toggle">
+                    <img src="icons/Bar.svg" class="icons nav__burger" />
+                    <img src="icons/xmark.svg" class="icons nav__close" />
+                </div>
+            </div>
+
+            <!-- Nav menu Bars -->
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <!-- Homepage -->
+                    <li><a href="index.html" class="nav__link">Home</a></li>
+
+                    <!-- Lessons Page -->
+                    <li class="dropdown__item">
+                        <a href="lessons.html" class="nav__link">
+                            Lessons
+                            <img src="icons/Downarrw.svg" class="dropdown__arrow icons" />
+                        </a>
+
+                        <ul class="dropdown__menu">
+                            <!-- DropDown Submenu For Lessons -->
+                            <li class="dropdown__subitem">
+                                <div><a href="lesson1.html" class="dropdown__link">
+                                        Lesson 1: Knowing Oneself <img class="icons" src="icons/plus.svg" />
+                                    </a>
+                                </div>
+
+
+                                <!-- Dropdown submenu for Lesson 1 -->
+                                <ul class="dropdown__submenu">
+                                    <li>
+                                        <a href="lesson1.html#objectives" class="dropdown__sublink"> Objectives </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson1.html#introduction" class="dropdown__sublink"> Introduction </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson1.html#concepts" class="dropdown__sublink"> Concepts </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson1.html#activity" class="dropdown__sublink"> Activity </a>
+                                    </li>
+                                </ul>
+
+                            <li class="dropdown__subitem">
+                                <div><a href="lesson2.html" class="dropdown__link">
+                                        Lesson 2: Developing the Whole Person <img class="icons" src="icons/plus.svg" />
+                                    </a>
+                                </div>
+
+
+                                <!-- Dropdown submenu for Lesson 2 -->
+                                <ul class="dropdown__submenu">
+                                    <li>
+                                        <a href="lesson2.html#objectives" class="dropdown__sublink"> Objectives </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson2.html#introduction" class="dropdown__sublink"> Introduction </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson2.html#concepts" class="dropdown__sublink"> Concepts </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson2.html#activity" class="dropdown__sublink"> Activity </a>
+                                    </li>
+                                </ul>
+
+
+                            </li>
+
+                            <li class="dropdown__subitem">
+                                <div><a href="lesson3.html" class="dropdown__link">
+                                        Lesson 3: Developmental Stages in Middle and Late Adolescence <img class="icons"
+                                            src="icons/plus.svg" />
+                                    </a>
+                                </div>
+
+
+                                <!-- Dropdown submenu for Lesson 3 -->
+                                <ul class="dropdown__submenu">
+                                    <li>
+                                        <a href="lesson3.html#objectives" class="dropdown__sublink"> Objectives </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson3.html#introduction" class="dropdown__sublink"> Introduction </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson3.html#concepts" class="dropdown__sublink"> Concepts </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson3.html#activity" class="dropdown__sublink"> Activity </a>
+                                    </li>
+                                </ul>
+
+                            </li>
+
+                            <li class="dropdown__subitem">
+                                <div><a href="lesson4.html" class="dropdown__link">
+                                        Lesson 4: Challenges During Middle and Late Adolescence <img class="icons"
+                                            src="icons/plus.svg" />
+                                    </a>
+                                </div>
+
+
+                                <!-- Dropdown submenu for Lesson 4 -->
+                                <ul class="dropdown__submenu">
+                                    <li>
+                                        <a href="lesson4.html#objectives" class="dropdown__sublink"> Objectives </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson4.html#introduction" class="dropdown__sublink"> Introduction </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson4.html#concepts" class="dropdown__sublink"> Concepts </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson4.html#activity" class="dropdown__sublink"> Activity </a>
+                                    </li>
+                                </ul>
+                            </li>
+
+                            <li class="dropdown__subitem">
+                                <div><a href="lesson5.html" class="dropdown__link">
+                                        Lesson 5: Coping with Stress in Middle and Late Adolescence <img class="icons"
+                                            src="icons/plus.svg" />
+                                    </a>
+                                </div>
+
+
+                                <!-- Dropdown submenu for Lesson 5 -->
+                                <ul class="dropdown__submenu">
+                                    <li>
+                                        <a href="lesson5.html#objectives" class="dropdown__sublink"> Objectives </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson5.html#introduction" class="dropdown__sublink"> Introduction </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson5.html#concepts" class="dropdown__sublink"> Concepts </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson5.html#activity" class="dropdown__sublink"> Activity </a>
+                                    </li>
+                                </ul>
+                            </li>
+
+                            <li class="dropdown__subitem">
+                                <div><a href="lesson6.html" class="dropdown__link">
+                                        Lesson 6: Mental Health and Well-Being in Middle & Late Adolescence <img
+                                            class="icons" src="icons/plus.svg" />
+                                    </a>
+                                </div>
+
+
+                                <!-- Dropdown submenu for Lesson 6 -->
+                                <ul class="dropdown__submenu">
+                                    <li>
+                                        <a href="lesson6.html#objectives" class="dropdown__sublink"> Objectives </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson6.html#introduction" class="dropdown__sublink"> Introduction </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson6.html#concepts" class="dropdown__sublink"> Concepts </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson6.html#activity" class="dropdown__sublink"> Activity </a>
+                                    </li>
+                                </ul>
+                            </li>
+
+                            <li class="dropdown__subitem">
+                                <div><a href="lesson7.html" class="dropdown__link">
+                                        Lesson 7: Emotional Intelligence <img class="icons" src="icons/plus.svg" />
+                                    </a>
+                                </div>
+
+
+                                <!-- Dropdown submenu for Lesson 7 -->
+                                <ul class="dropdown__submenu">
+                                    <li>
+                                        <a href="lesson7.html#objectives" class="dropdown__sublink"> Objectives </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson7.html#introduction" class="dropdown__sublink"> Introduction </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson7.html#concepts" class="dropdown__sublink"> Concepts </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson7.html#activity" class="dropdown__sublink"> Activity </a>
+                                    </li>
+                                </ul>
+                            </li>
+
+                            <li class="dropdown__subitem">
+                                <div><a href="lesson8.html" class="dropdown__link">
+                                        Lesson 8: Personal Relationships <img class="icons" src="icons/plus.svg" />
+                                    </a>
+                                </div>
+
+
+                                <!-- Dropdown submenu for Lesson 8 -->
+                                <ul class="dropdown__submenu">
+                                    <li>
+                                        <a href="lesson8.html#objectives" class="dropdown__sublink"> Objectives </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson8.html#introduction" class="dropdown__sublink"> Introduction </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson8.html#concepts" class="dropdown__sublink"> Concepts </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson8.html#activity" class="dropdown__sublink"> Activity </a>
+                                    </li>
+                                </ul>
+                            </li>
+
+                            <li class="dropdown__subitem">
+                                <div><a href="lesson9.html" class="dropdown__link">
+                                        Lesson 9: Social Relationships <img class="icons" src="icons/plus.svg" />
+                                    </a>
+                                </div>
+
+
+                                <!-- Dropdown submenu for Lesson 9-->
+                                <ul class="dropdown__submenu">
+                                    <li>
+                                        <a href="lesson9.html#objectives" class="dropdown__sublink"> Objectives </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson9.html#introduction" class="dropdown__sublink"> Introduction </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson9.html#concepts" class="dropdown__sublink"> Concepts </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson9.html#activity" class="dropdown__sublink"> Activity </a>
+                                    </li>
+                                </ul>
+                            </li>
+
+                            <li class="dropdown__subitem">
+                                <div><a href="lesson10.html" class="dropdown__link">
+                                        Lesson 10: Persons and Careers <img class="icons" src="icons/plus.svg" />
+                                    </a>
+                                </div>
+
+
+                                <!-- Dropdown submenu for Lesson 10 -->
+                                <ul class="dropdown__submenu">
+                                    <li>
+                                        <a href="lesson10.html#objectives" class="dropdown__sublink"> Objectives </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson10.html#introduction" class="dropdown__sublink"> Introduction
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson10.html#concepts" class="dropdown__sublink"> Concepts </a>
+                                    </li>
+                                    <li>
+                                        <a href="lesson10.html#activity" class="dropdown__sublink"> Activity </a>
+                                    </li>
+                                </ul>
+                            </li>
+                    </li>
+                </ul>
+                </li>
+
+                <!-- Quiz Page -->
+                <li class="dropdown__item">
+                    <a href="quiz.html" class="nav__link">
+                        Quiz
+                        <img src="icons/Downarrw.svg" class="dropdown__arrow icons" />
+                    </a>
+
+                    <ul class="dropdown__menu">
+                        <li>
+                            <a href="quizlesson1.html" class="dropdown__link">
+                                Quiz 1
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="quizlesson2.html" class="dropdown__link">
+                                Quiz 2
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="quizlesson3.html" class="dropdown__link">
+                                Quiz 3
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="quizlesson4.html" class="dropdown__link">
+                                Quiz 4
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="quizlesson5.html" class="dropdown__link">
+                                Quiz 5
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="quizlesson6.html" class="dropdown__link">
+                                Quiz 6
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="quizlesson7.html" class="dropdown__link">
+                                Quiz 7
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="quizlesson8.html" class="dropdown__link">
+                                Quiz 8
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="quizlesson9.html" class="dropdown__link">
+                                Quiz 9
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="quizlesson10.html" class="dropdown__link">
+                                Quiz 10
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li><a href="resources.html" class="nav__link">Resources</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Quiz 2</h1>
+            </div>
+        </section>
+
+        <!-- Divider Section -->
+        <hr class="linebr" id="lessons" />
+        <main>
+
+        <!-- LESSON 2 QUIZ -->
+        <div class="quiz-container">
+
+            <h2>Lesson 2: Developing the Whole Person</h2>
+            <p>Answer all 15 questions carefully.</p>
+
+            <form id="quizForm">
+
+                <!-- QUESTION 1 -->
+                <div class="question">
+                    <h3>1. It emphasizes the totality of the person.</h3>
+
+                    <label><input type="radio" name="q1" value="A" required> A. Holism</label>
+                    <label><input type="radio" name="q1" value="B"> B. Dualism</label>
+                    <label><input type="radio" name="q1" value="C"> C. Individualism</label>
+                    <label><input type="radio" name="q1" value="D"> D. Humanism</label>
+                </div>
+
+                <!-- QUESTION 2 -->
+                <div class="question">
+                    <h3>2. Socrates argued that the person is dualistic, made up of a body and soul.</h3>
+
+                    <label><input type="radio" name="q2" value="True" required> True</label>
+                    <label><input type="radio" name="q2" value="False"> False</label>
+                </div>
+
+                <!-- MATCHING ACTIVITY -->
+                <div class="question">
+                    <h3>Connect the Answer to the Question</h3>
+                    <p>Choose the correct aspect of development for each description.</p>
+
+                    <p><b>3. Physical attributes</b></p>
+                    <select name="q3" required>
+                        <option value="" disabled selected>Select an answer</option>
+                        <option value="A">Physiological</option>
+                        <option value="B">Cognitive</option>
+                        <option value="C">Psychological</option>
+                        <option value="D">Social</option>
+                        <option value="E">Spiritual</option>
+                    </select>
+
+                    <p><b>4. Intellectual functioning</b></p>
+                    <select name="q4" required>
+                        <option value="" disabled selected>Select an answer</option>
+                        <option value="A">Physiological</option>
+                        <option value="B">Cognitive</option>
+                        <option value="C">Psychological</option>
+                        <option value="D">Social</option>
+                        <option value="E">Spiritual</option>
+                    </select>
+
+                    <p><b>5. How thinking, feeling, and behaving interact</b></p>
+                    <select name="q5" required>
+                        <option value="" disabled selected>Select an answer</option>
+                        <option value="A">Physiological</option>
+                        <option value="B">Cognitive</option>
+                        <option value="C">Psychological</option>
+                        <option value="D">Social</option>
+                        <option value="E">Spiritual</option>
+                    </select>
+
+                    <p><b>6. Interaction with others</b></p>
+                    <select name="q6" required>
+                        <option value="" disabled selected>Select an answer</option>
+                        <option value="A">Physiological</option>
+                        <option value="B">Cognitive</option>
+                        <option value="C">Psychological</option>
+                        <option value="D">Social</option>
+                        <option value="E">Spiritual</option>
+                    </select>
+
+                    <p><b>7. Beliefs, values, and virtues</b></p>
+                    <select name="q7" required>
+                        <option value="" disabled selected>Select an answer</option>
+                        <option value="A">Physiological</option>
+                        <option value="B">Cognitive</option>
+                        <option value="C">Psychological</option>
+                        <option value="D">Social</option>
+                        <option value="E">Spiritual</option>
+                    </select>
+                </div>
+
+                <!-- QUESTION 8 -->
+                <div class="question">
+                    <h3>8. Which of the following refers to the development of the whole person?</h3>
+
+                    <label><input type="radio" name="q8" value="A" required> A. Holistic Development</label>
+                    <label><input type="radio" name="q8" value="B"> B. Physical Development</label>
+                    <label><input type="radio" name="q8" value="C"> C. Social Development</label>
+                    <label><input type="radio" name="q8" value="D"> D. Emotional Development</label>
+                </div>
+
+                <!-- QUESTION 9 -->
+                <div class="question">
+                    <h3>9. Which aspect of development focuses on the body's growth and physical health?</h3>
+
+                    <label><input type="radio" name="q9" value="A" required> A. Cognitive</label>
+                    <label><input type="radio" name="q9" value="B"> B. Spiritual</label>
+                    <label><input type="radio" name="q9" value="C"> C. Physiological</label>
+                    <label><input type="radio" name="q9" value="D"> D. Social</label>
+                </div>
+
+                <!-- QUESTION 10 -->
+                <div class="question">
+                    <h3>10. Which aspect involves learning, reasoning, and problem-solving?</h3>
+
+                    <label><input type="radio" name="q10" value="A" required> A. Social</label>
+                    <label><input type="radio" name="q10" value="B"> B. Cognitive</label>
+                    <label><input type="radio" name="q10" value="C"> C. Spiritual</label>
+                    <label><input type="radio" name="q10" value="D"> D. Physiological</label>
+                </div>
+
+                <!-- QUESTION 11 -->
+                <div class="question">
+                    <h3>11. Which aspect focuses on understanding and managing emotions?</h3>
+
+                    <label><input type="radio" name="q11" value="A" required> A. Psychological</label>
+                    <label><input type="radio" name="q11" value="B"> B. Physiological</label>
+                    <label><input type="radio" name="q11" value="C"> C. Spiritual</label>
+                    <label><input type="radio" name="q11" value="D"> D. Social</label>
+                </div>
+
+                <!-- QUESTION 12 -->
+                <div class="question">
+                    <h3>12. Which aspect helps a person build relationships and communicate with others?</h3>
+
+                    <label><input type="radio" name="q12" value="A" required> A. Cognitive</label>
+                    <label><input type="radio" name="q12" value="B"> B. Spiritual</label>
+                    <label><input type="radio" name="q12" value="C"> C. Social</label>
+                    <label><input type="radio" name="q12" value="D"> D. Physiological</label>
+                </div>
+
+                <!-- QUESTION 13 -->
+                <div class="question">
+                    <h3>13. Which aspect of development involves a person's beliefs and values?</h3>
+
+                    <label><input type="radio" name="q13" value="A" required> A. Physiological</label>
+                    <label><input type="radio" name="q13" value="B"> B. Spiritual</label>
+                    <label><input type="radio" name="q13" value="C"> C. Cognitive</label>
+                    <label><input type="radio" name="q13" value="D"> D. Social</label>
+                </div>
+
+                <!-- QUESTION 14 -->
+                <div class="question">
+                    <h3>14. What is the main goal of holistic development?</h3>
+
+                    <label><input type="radio" name="q14" value="A" required> A. To focus only on physical
+                        growth</label>
+                    <label><input type="radio" name="q14" value="B"> B. To improve only intellectual abilities</label>
+                    <label><input type="radio" name="q14" value="C"> C. To develop only social skills</label>
+                    <label><input type="radio" name="q14" value="D"> D. To develop all aspects of a person</label>
+                </div>
+
+                <!-- QUESTION 15 -->
+                <div class="question">
+                    <h3>15. Why is holistic development important?</h3>
+
+                    <label><input type="radio" name="q15" value="A" required> A. It focuses on one aspect of
+                        life</label>
+                    <label><input type="radio" name="q15" value="B"> B. It helps develop a balanced and well-rounded
+                        person</label>
+                    <label><input type="radio" name="q15" value="C"> C. It avoids social interaction</label>
+                    <label><input type="radio" name="q15" value="D"> D. It focuses only on academic performance</label>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Submit Answers
+                </button>
+
+            </form>
+
+            <!-- RESULT SECTION -->
+            <section id="result" class="result" hidden>
+                <h2>Quiz Result</h2>
+                <h3 id="score"></h3>
+                <p id="percentage"></p>
+                <p id="message"></p>
+
+                <button type="button" onclick="location.reload()">
+                    Retake Quiz
+                </button>
+            </section>
+
+        </div>
+        </main>
+
+
+        <!-- Sakit ng paa ko!! Footer -->
+        <footer class="site-footer">
+            <div class="footer-content">
+                <div>
+                    <h2>PerDev Academy</h2>
+                </div>
+
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="lessons.html">Lessons</a>
+                    <a href="quiz.html">Quiz</a>
+                    <a href="resources.html">Resources</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Group 2. For educational purposes only.</p>
+            </div>
+        </footer>
+
+        <script src="scripts/script.js"></script>
+        <script src="scripts/quiz2.js"></script>
+</body>
+
+</html>
