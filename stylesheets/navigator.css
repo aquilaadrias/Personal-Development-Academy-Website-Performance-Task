@@ -1,0 +1,377 @@
+@import url("https://fontawesome.com/icons/classic/solid/bars");
+
+:root {
+  --header-height: 3.5rem;
+
+  /* Signature Colors */
+  --green-color: #003300;
+  --green-color-light: #1c4a1c;
+  --green-color-lighten: #396039;
+  --white-color: #fff;
+  --body-color: #fafafa;
+  --green-light: #eaf7ef;
+
+  /* Font Styles */
+  --body-font: Arial, sans-serif;
+  --normal-font-size: 0.938rem;
+
+  /* Font Weight */
+  --font-regular: 400;
+  --font-semi-bold: 600;
+
+  /* z-index */
+  --z-tooltip: 10;
+  --z-fixed: 100;
+}
+
+/* Reponsive Text */
+@media screen and (min-width: 1024px) {
+  :root {
+    --normal-font-size: 1rem;
+  }
+}
+
+/* Base */
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: var(--body-font);
+  font-size: var(--normal-font-size);
+  background-color: var(--body-color);
+}
+
+nav ul {
+  list-style: none;
+}
+
+header a {
+  text-decoration: none;
+}
+
+/* CSS Classes */
+
+/* Header */
+.container {
+  max-width: 1120px;
+  margin-inline: 1.5rem;
+}
+
+.icons {
+  width: 16px;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: var(--green-color) !important;
+  box-shadow: 0 2px 16px #336600;
+  z-index: var(--z-fixed);
+}
+
+/* Nav */
+.nav {
+  height: var(--header-height);
+}
+
+.nav__logo,
+.nav__close,
+.nav__burger {
+  color: var(--white-color);
+}
+
+.nav__data {
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav__logo {
+  font-size: 22px;
+  display: inline-flex;
+  align-items: center;
+  column-gap: 0.25rem;
+  font-weight: var(--font-semi-bold);
+  color: var(--green-light);
+}
+
+.nav__toggle {
+  position: relative;
+  width: 32px;
+  height: 32px;
+}
+
+.nav__burger,
+.nav__close {
+  position: absolute;
+  width: max-content;
+  height: max-content;
+  inset: 0;
+  margin: auto;
+  cursor: pointer;
+  transition:
+    opacity 0.1s,
+    transform 0.4s;
+}
+
+.nav__close {
+  opacity: 0;
+}
+
+/* Nav for mobile device */
+@media screen and (max-width: 1118px) {
+  .nav__menu {
+    position: absolute;
+    left: 0;
+    top: 2.5rem;
+    width: 100%;
+    backdrop-filter: blur(2px);
+    height: calc(100vh - 3.5rem);
+    overflow: auto;
+    pointer-events: none;
+    opacity: 0;
+    transition:
+      top 0.4s,
+      opacity 0.3s;
+  }
+
+  .nav__menu::-webkit-scrollbar {
+    width: 0;
+  }
+
+  .nav__list {
+    background-color: var(--green-color);
+    padding-top: 1rem;
+  }
+}
+
+/* Navigator Links */
+.nav__link {
+  color: var(--white-color);
+  background-color: var(--green-color);
+  font-weight: var(--font-semi-bold);
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background-color 0.3s;
+}
+
+.nav__link:hover {
+  background-color: var(--green-color-light);
+}
+
+/* Show Menu Style */
+.show-menu {
+  opacity: 1;
+  top: 3.5rem;
+  pointer-events: initial;
+}
+
+/* Show icon */
+.show-icon .nav__burger {
+  opacity: 0;
+  transform: rotate(90deg);
+}
+
+.show-icon .nav__close {
+  opacity: 1;
+  transform: rotate(90deg);
+}
+
+/* Drow Down */
+.dropdown__item {
+  cursor: pointer;
+}
+
+.dropdown__arrow {
+  font-size: 1.25rem;
+  font-weight: initial;
+  transition: transform 0.4s;
+}
+
+.dropdown__link,
+.dropdown__sublink {
+  padding: 1.25rem 1.25rem 1.25rem 2.5rem;
+  color: var(--white-color);
+  background-color: var(--green-color-light);
+  display: flex;
+  align-items: center;
+  column-gap: 0.5rem;
+  font-weight: var(--font-semi-bold);
+  transition: background-color 0.3s;
+  justify-content: space-between;
+}
+
+.dropdown__link:hover,
+.dropdown__sublink:hover {
+  background-color: var(--green-color);
+}
+
+.dropdown__menu,
+.dropdown__submenu {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease-out;
+  background-color: var(--green-color-light);
+}
+
+/* Drop Down Menu & Sub*/
+.dropdown__item:hover .dropdown__menu,
+.dropdown__subitem:hover .dropdown__submenu {
+  max-height: 1000px;
+  transition: max-height 0.4s ease-in;
+}
+
+.dropdown__item:hover .dropdown__arrow {
+  transform: rotate(180deg);
+}
+
+.dropdown__add {
+  margin-left: auto;
+}
+
+.dropdown__sublink {
+  background-color: var(--green-color-light);
+}
+
+/* Large Device */
+@media screen and (min-width: 1118px) {
+  /*Navigator*/
+  .container {
+    margin-inline: auto;
+  }
+
+  .nav {
+    height: calc(var(--header-height) + 2rem);
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .nav__toggle {
+    display: none;
+  }
+
+  .nav__list {
+    height: 100%;
+    display: flex;
+    column-gap: 3rem;
+  }
+
+  .nav__link {
+    height: 100%;
+    padding: auto 50px;
+    justify-content: space-between;
+    column-gap: 0.25rem;
+  }
+
+  .nav__link:hover {
+    background-color: transparent;
+  }
+
+  /* Desktop Dropdown */
+  .dropdown__item,
+  .dropdown__subitem {
+    position: relative;
+  }
+
+  /* Main Dropdown */
+
+  .dropdown__menu {
+    position: absolute;
+    left: 0;
+    top: 5.5rem;
+
+    width: 320px;
+    max-height: calc(100vh - 7rem);
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    /* Hide scrollbar */
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+
+    opacity: 0;
+    pointer-events: none;
+
+    transition:
+      opacity 0.3s,
+      top 0.3s;
+  }
+
+  /* Hide scrollbar for Chrome, Edge, and Opera */
+  .dropdown__menu::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Show Main Dropdown */
+  .dropdown__item:hover > .dropdown__menu {
+    opacity: 1;
+    top: 5.5rem;
+    pointer-events: auto;
+
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  /* Nested Submenu */
+  .dropdown__submenu {
+    position: static;
+
+    width: 100%;
+    max-height: 0;
+    overflow: hidden;
+
+    opacity: 1;
+    pointer-events: none;
+
+    transition: max-height 0.3s ease;
+  }
+
+  /* Show Nested Submenu */
+  .dropdown__subitem:hover > .dropdown__submenu {
+    max-height: 300px;
+    pointer-events: auto;
+  }
+
+  /* Lesson Dropdown Links */
+  .dropdown__link {
+    cursor: pointer;
+  }
+
+  .dropdown__sublink {
+    padding-left: 3.5rem;
+  }
+}
+
+/* Desktop dropdown scrolling */
+@media screen and (min-width: 1118px) {
+  .dropdown__item {
+    position: relative;
+  }
+
+  .dropdown__menu {
+    max-height: calc(100vh - 7rem) !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    scrollbar-width: thin;
+    overscroll-behavior: contain;
+  }
+
+  .dropdown__menu::-webkit-scrollbar {
+    width: 7px;
+  }
+
+  .dropdown__menu::-webkit-scrollbar-thumb {
+    background: #396039;
+    border-radius: 10px;
+  }
+}
